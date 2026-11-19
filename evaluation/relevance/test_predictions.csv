@@ -1,0 +1,4 @@
+query,document,label,score,predicted_label
+What are the placement opportunities?,The placement brochure contains company and recruitment information.,1,0.021153973,1
+What is the fee structure?,The fee document contains tuition and other fee details.,1,0.014880478,1
+What are the placement opportunities?,The academic calendar lists holidays.,0,1.6187396e-05,0

@@ -1,0 +1,229 @@
+
+# =============================================================
+# Google Cloud Build - CI/CD Pipeline
+# JUET College Chatbot (Backend + Frontend)
+#
+# Run:
+# gcloud builds submit --config cloudbuild.yaml .
+# =============================================================
+
+substitutions:
+  _REGION: asia-south1
+  _BACKEND_SERVICE: juet-chatbot-api
+  _FRONTEND_SERVICE: juet-chatbot-ui
+  _REPO: juet-chatbot
+
+steps:
+
+  # -------------------------------------------------------
+  # Step 1: Build Backend Docker Image
+  # -------------------------------------------------------
+  - name: "gcr.io/cloud-builders/docker"
+    id: build-backend
+    args:
+      - build
+      - -t
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:$COMMIT_SHA"
+      - -t
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:latest"
+      - -f
+      - Dockerfile
+      - .
+
+  # -------------------------------------------------------
+  # Step 2: Push Backend Image
+  # -------------------------------------------------------
+  - name: "gcr.io/cloud-builders/docker"
+    id: push-backend
+    waitFor:
+      - build-backend
+    args:
+      - push
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:$COMMIT_SHA"
+
+  - name: "gcr.io/cloud-builders/docker"
+    id: push-backend-latest
+    waitFor:
+      - build-backend
+    args:
+      - push
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:latest"
+
+  # -------------------------------------------------------
+  # Step 3: Deploy Backend to Cloud Run
+  # -------------------------------------------------------
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: deploy-backend
+    waitFor:
+      - push-backend
+      - push-backend-latest
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_BACKEND_SERVICE}
+      - --image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:$COMMIT_SHA
+      - --region=${_REGION}
+      - --platform=managed
+      - --allow-unauthenticated
+      - --memory=4Gi
+      - --cpu=2
+      - --timeout=300
+      - --concurrency=10
+      - --min-instances=0
+      - --max-instances=3
+      - --set-secrets=GROQ_API_KEY=GROQ_API_KEY:latest,HF_TOKEN=HF_TOKEN:latest,LANGSMITH_API_KEY=LANGSMITH_API_KEY:latest
+
+  # -------------------------------------------------------
+  # Step 4: Get Backend URL
+  # -------------------------------------------------------
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: get-backend-url
+    waitFor:
+      - deploy-backend
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        BACKEND_URL="$(gcloud run services describe ${_BACKEND_SERVICE} \
+          --region=${_REGION} \
+          --format='value(status.url)')"
+
+        if [ -z "$BACKEND_URL" ]; then
+          echo "ERROR: Backend URL could not be retrieved."
+          exit 1
+        fi
+
+        echo "Backend URL: $BACKEND_URL"
+        echo -n "$BACKEND_URL" > /workspace/backend_url.txt
+
+  # -------------------------------------------------------
+  # Step 5: Build Frontend with Backend URL
+  # -------------------------------------------------------
+  - name: "gcr.io/cloud-builders/docker"
+    id: build-frontend
+    waitFor:
+      - get-backend-url
+    entrypoint: sh
+    args:
+      - -c
+      - |
+        BACKEND_URL="$(cat /workspace/backend_url.txt)"
+
+        if [ -z "$BACKEND_URL" ]; then
+          echo "ERROR: VITE_API_URL is empty."
+          exit 1
+        fi
+
+        docker build \
+          -t ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:$COMMIT_SHA \
+          -t ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:latest \
+          --build-arg VITE_API_URL="$BACKEND_URL" \
+          -f Dockerfile.frontend \
+          .
+
+  # -------------------------------------------------------
+  # Step 6: Push Frontend Image
+  # -------------------------------------------------------
+  - name: "gcr.io/cloud-builders/docker"
+    id: push-frontend
+    waitFor:
+      - build-frontend
+    args:
+      - push
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:$COMMIT_SHA"
+
+  - name: "gcr.io/cloud-builders/docker"
+    id: push-frontend-latest
+    waitFor:
+      - build-frontend
+    args:
+      - push
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:latest"
+
+  # -------------------------------------------------------
+  # Step 7: Deploy Frontend to Cloud Run
+  # -------------------------------------------------------
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: deploy-frontend
+    waitFor:
+      - push-frontend
+      - push-frontend-latest
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_FRONTEND_SERVICE}
+      - --image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:$COMMIT_SHA
+      - --region=${_REGION}
+      - --platform=managed
+      - --allow-unauthenticated
+      - --memory=512Mi
+      - --cpu=1
+      - --timeout=120
+      - --concurrency=20
+      - --min-instances=0
+      - --max-instances=5
+
+  # -------------------------------------------------------
+  # Step 8: Get Frontend URL
+  # -------------------------------------------------------
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: get-frontend-url
+    waitFor:
+      - deploy-frontend
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        FRONTEND_URL="$(gcloud run services describe ${_FRONTEND_SERVICE} \
+          --region=${_REGION} \
+          --format='value(status.url)')"
+
+        if [ -z "$FRONTEND_URL" ]; then
+          echo "ERROR: Frontend URL could not be retrieved."
+          exit 1
+        fi
+
+        echo "Frontend URL: $FRONTEND_URL"
+        echo -n "$FRONTEND_URL" > /workspace/frontend_url.txt
+
+  # -------------------------------------------------------
+  # Step 9: Update Backend CORS
+  # -------------------------------------------------------
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: update-backend-cors
+    waitFor:
+      - get-frontend-url
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        FRONTEND_URL="$(cat /workspace/frontend_url.txt)"
+
+        if [ -z "$FRONTEND_URL" ]; then
+          echo "ERROR: Frontend URL is empty."
+          exit 1
+        fi
+
+        gcloud run services update ${_BACKEND_SERVICE} \
+          --region=${_REGION} \
+          --update-env-vars="FRONTEND_URL=$FRONTEND_URL"
+
+        echo "Backend CORS updated successfully."
+
+# -------------------------------------------------------
+# Build Configuration
+# -------------------------------------------------------
+options:
+  logging: CLOUD_LOGGING_ONLY
+  machineType: E2_HIGHCPU_8
+
+# -------------------------------------------------------
+# Images
+# -------------------------------------------------------
+images:
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:$COMMIT_SHA"
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_BACKEND_SERVICE}:latest"
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:$COMMIT_SHA"
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_FRONTEND_SERVICE}:latest"

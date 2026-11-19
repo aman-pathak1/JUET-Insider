@@ -1,0 +1,1419 @@
+{
+    "summary": {
+        "total_test_cases": 12,
+        "answerable_cases_evaluated": 10,
+        "unanswerable_cases": 2,
+        "top_k": 5,
+        "mean_precision_at_k": 0.16,
+        "mean_recall_at_k": 0.5333,
+        "mean_mrr": 0.5333,
+        "recall_definition": "Expected page coverage among retrieved relevant chunks"
+    },
+    "results": [
+        {
+            "id": "RAG001",
+            "question": "What is the minimum attendance required at JUET?",
+            "expected_answer": "A minimum of 80% attendance is required.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                1,
+                2
+            ],
+            "covered_expected_pages": [
+                46,
+                50
+            ],
+            "precision_at_k": 0.4,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules]\n(a) All students are expected to be present in every lecture, tutorial, practical or drawing class scheduled for them.\n(b) A student must have a minimum attendance of 80% in a courseduring a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-1, T-2 and T-3 Examinations. The Course Coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor, but past precedence cannot be quoted for permitting students at lower percentage. If cut off for detention in examination is placed below 80%, it will include all considerations and no separate grace on medical reasons will be granted.\n(c) In order to maintain the attendance record of a particular course, a roll call shall be taken in every scheduled lecture, tutorial andpractical class.\n(d) For the purpose of attendance, every scheduled practical class will be counted as one unit irrespective of the number of contact hours.\n(e) Students/parents are advised to monitor the attendance in webkiosk from time to time. Shortfall in attendance will also be intimated to parents periodically by SMS on their registered mobile number.\n(f) Students are warned not to delay their registration at the beginning of the semester.",
+                    "metadata": {
+                        "page_start": 50,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "chunk_id": "36d9f8d6a4bd",
+                        "academic_year": "2023-24",
+                        "index": true,
+                        "content_type": "prose",
+                        "doc_type": "rules_regulations",
+                        "audience": "students",
+                        "section": "7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules",
+                        "page_end": 50,
+                        "source_page": 16
+                    },
+                    "distance": 0.3265101909637451,
+                    "relevant": true
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement]\n(a) A student must have a minimum attendance of 80% in a course during a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-3examinations. The course coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor.\n(b) If the attendance profile of a student is unsatisfactory (as given in therules below), he/she will not be permitted to appear in the theory examination. Such student shall not be allowed to take the supplementary examination.",
+                    "metadata": {
+                        "content_type": "prose",
+                        "page_start": 46,
+                        "index": true,
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "chunk_id": "1314764fbe1f",
+                        "audience": "students",
+                        "source_page": "12-13",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_end": 47
+                    },
+                    "distance": 0.3358267545700073,
+                    "relevant": true
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)]\nOn approval of the Vice Chancellor, Summer Courses may be run for only those students who fail in not more than three theory papers. The course will be run for minimum 6 weeks duration with conduct of 42/56 classes in 3/4 credit courses. Minimum attendance required will be 80%. No grace of medical or any other reason will be granted. The student will be tested by conducting two examinations in the pattern of ST1 & ST2. There will be no supplementary examinations or retest for failure/ absentee cases.",
+                    "metadata": {
+                        "source_page": 14,
+                        "index": true,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)",
+                        "content_type": "prose",
+                        "academic_year": "2023-24",
+                        "audience": "students",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "chunk_id": "fbf01f2c8eec",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_end": 48,
+                        "doc_type": "rules_regulations",
+                        "page_start": 48
+                    },
+                    "distance": 0.3853418231010437,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 14. STANDING ORDERS FOR EXAMINATIONS]\nAll students appearing in examination are required to follow the following Do’s & Don’ts:-\n(a) Do’s:- Be\n(i) Present in exam hall 15 minutes before exam time.\n(ii) In the University uniform i.e. black shoes, navy blue trouser and sky blue Shirt, Tie & Blazer.\n(iii) In possession of the University Identity Card.\n(iv) In possession of all required items i.e. pen, pencil, scale, eraser & drawing kit etc.\n(v) Seated on the allotted seat as per seating plan.\n(vi) Write enrolment no. on question paper after distribution.\n(vii) Start writing in answer script in specified time as announced by bell or indicated by Invigilator in Charge.\n(b) Don’ts\n(i) Bring mobile phones/any electronic device like, ear phone, electronic pen, electronic watch or any other electronic gadgets with audio-visual specification in the examination hall. (ii) Bring calculator of specification beyond fx-100. (iii) Discussion with other examinee(s) or speak loudly. (iv) Change of seat OR exchange of answer scripts/question paper.\n(v) Write anything in question paper other than Enrolment Number. (vi) Write in answer scripts prior distribution of question paper and till told to do so by the invigilation staffs. (vii) Use of any chit, materials or any unauthorized materials for writing your answer script. (viii) Argue with examinees, invigilator, invigilator incharge & other authorities or fellow students. (ix) Bring any other unauthorized material in any form in to the exam hall.",
+                    "metadata": {
+                        "chunk_id": "d388de6d085a",
+                        "index": true,
+                        "source_page": 27,
+                        "academic_year": "2023-24",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "doc_type": "rules_regulations",
+                        "page_start": 61,
+                        "content_type": "prose",
+                        "section": "14. STANDING ORDERS FOR EXAMINATIONS",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 61,
+                        "audience": "students"
+                    },
+                    "distance": 0.3930168151855469,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.2 Minimum Number of Students to be registered in a Course/ Minor Specialization]\nAn Undergraduate Programme or a Branch shall run only if there is a minimum registration of 30 students in that course/ minor specialization. Under special circumstances, an Elective Course/minor specialization may be run with a lesser number with prior permission of the Vice Chancellor.",
+                    "metadata": {
+                        "doc_type": "rules_regulations",
+                        "page_end": 40,
+                        "index": true,
+                        "content_type": "prose",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.2 Minimum Number of Students to be registered in a Course/ Minor Specialization",
+                        "chunk_id": "cbf03bf52daf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "source_page": 6,
+                        "academic_year": "2023-24",
+                        "page_start": 40,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "audience": "students"
+                    },
+                    "distance": 0.39928996562957764,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG002",
+            "question": "What happens if a student's attendance is below 80%?",
+            "expected_answer": "The student may be detained from appearing in the theory examination.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                1,
+                2
+            ],
+            "covered_expected_pages": [
+                46,
+                50
+            ],
+            "precision_at_k": 0.4,
+            "recall_at_k": 0.6666666666666666,
+            "mrr": 1.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement]\n(a) A student must have a minimum attendance of 80% in a course during a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-3examinations. The course coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor.\n(b) If the attendance profile of a student is unsatisfactory (as given in therules below), he/she will not be permitted to appear in the theory examination. Such student shall not be allowed to take the supplementary examination.",
+                    "metadata": {
+                        "chunk_id": "1314764fbe1f",
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "index": true,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "audience": "students",
+                        "page_start": 46,
+                        "page_end": 47,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement",
+                        "source_page": "12-13",
+                        "content_type": "prose",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters."
+                    },
+                    "distance": 0.2761080861091614,
+                    "relevant": true
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules]\n(a) All students are expected to be present in every lecture, tutorial, practical or drawing class scheduled for them.\n(b) A student must have a minimum attendance of 80% in a courseduring a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-1, T-2 and T-3 Examinations. The Course Coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor, but past precedence cannot be quoted for permitting students at lower percentage. If cut off for detention in examination is placed below 80%, it will include all considerations and no separate grace on medical reasons will be granted.\n(c) In order to maintain the attendance record of a particular course, a roll call shall be taken in every scheduled lecture, tutorial andpractical class.\n(d) For the purpose of attendance, every scheduled practical class will be counted as one unit irrespective of the number of contact hours.\n(e) Students/parents are advised to monitor the attendance in webkiosk from time to time. Shortfall in attendance will also be intimated to parents periodically by SMS on their registered mobile number.\n(f) Students are warned not to delay their registration at the beginning of the semester.",
+                    "metadata": {
+                        "source_page": 16,
+                        "index": true,
+                        "doc_type": "rules_regulations",
+                        "audience": "students",
+                        "section": "7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules",
+                        "academic_year": "2023-24",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 50,
+                        "chunk_id": "36d9f8d6a4bd",
+                        "page_start": 50,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "content_type": "prose"
+                    },
+                    "distance": 0.31055140495300293,
+                    "relevant": true
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 8. PROCEDURE FOR ENQUIRIES AND PUNISHMENTS FOR DISCIPLINARY CASES OF STUDENTS > 8.2 Computation of Yearly Discipline Grades:]\n| col1 | col2 | col3 |\n|---|---|---|\n| (a) | Simple warning (e.g. defiance depending upon nature of office order etc.); | 5% |\n| (b) | Warning letter on violation of rules; | 10% |\n| (c) | Provoking students to miss a class or for other indiscipline activity, Mass Bunk of the Class; | 10% |\n| (d) | Disobedience, misbehaviour with officials and teacher(s); | 20% |\n| (e) | Visiting socially unacceptable website or equivalent act including possession and use of contraband material, consumption of Alcohol, smoking within the University premises; | 25% |\n| (f) | Stealing a book from Library or Stealing anything from anywhere within the University premises | 50% |\n| (g) | Damage to the University Property | 100% |\n| (h) | Expulsion from Hostel as a punishment for committing any other misconduct | 100% |\n| (i) | Any activity by the student (s) to defame the University | 100% |",
+                    "metadata": {
+                        "chunk_id": "b434a8bf6de8",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "academic_year": "2023-24",
+                        "page_start": 53,
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t11",
+                        "page_end": 53,
+                        "doc_type": "rules_regulations",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "table",
+                        "section": "8. PROCEDURE FOR ENQUIRIES AND PUNISHMENTS FOR DISCIPLINARY CASES OF STUDENTS > 8.2 Computation of Yearly Discipline Grades:",
+                        "index": true,
+                        "audience": "students",
+                        "source_page": 19
+                    },
+                    "distance": 0.36705726385116577,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 11. STANDING ORDERS FOR CONDUCT AND BEHAVIOUR]\n11.1 Students should be present in all their classes. They should likewise carry out other out-door and extra-curricular duties assigned to them. Their attendance and leave is governed by the regulations pertaining to them.\n11.2 Students must give their undivided attention to their academic work and must be respectful to their teachers and supervisors.\n11.3 All students must carry I-cards with them at all times. Identity card can be asked to be shown by the student by any competent authority including security guards at the entry gate of the University as well as Annapurna, hostel. I-card is an important document. Loss of I-card may invite fine in disciplinary grade or monetary fine as decided from time to time.\n11.4 Students must conduct themselves with due decorum in the classes, laboratories, etc. and move in an orderly and disciplined manner. They must conduct themselves in a manner worthy of great traditions.\n11.5 Students, who fail to make sufficient progress in their studies and also do not maintain the required attendance in the classes, are liable to be debarred from appearing in the final examination and given Fail grade.\n11.6 If in a particular class/period more than 50% students are absent, it would be regarded as mass absenteeism and an act of indiscipline. Disciplinary action will be taken on the students indulging in mass absentation.",
+                    "metadata": {
+                        "page_end": 59,
+                        "content_type": "prose",
+                        "section": "11. STANDING ORDERS FOR CONDUCT AND BEHAVIOUR",
+                        "index": true,
+                        "page_start": 58,
+                        "chunk_id": "b993b50eb792",
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "source_page": "24-25",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "audience": "students"
+                    },
+                    "distance": 0.3824884295463562,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 11. STANDING ORDERS FOR CONDUCT AND BEHAVIOUR]\nwould be regarded as mass absenteeism and an act of indiscipline. Disciplinary action will be taken on the students indulging in mass absentation.\n\n11.7 No student shall disobey any order issued by the University. Students must behave with due decorum towards their fellow students. Girlstudents must be shown special consideration in this regard. Allfaculty & employees must be given due respect by the students.\n11.8 Students should not indulge in violence of any kind with fellowstudents, teaching faculty and employees of the University within or outside the University. Violence by any student or group of students will lead to severe disciplinary action such as rustication/expulsion & heavy fine.\n11.9 Students are not allowed to become members of outside societies or allowed to join discussion of a political nature or to take part in any political activity without prior permission of the University.\n11.10 No meeting of the students other than those organized under theaegis of the various recognized students activities shall be organised without the prior permission in writing from the Vice Chancellor.\n11.11 No meeting/function within the University campus to which anyoutsider is invited shall be organized nor shall any outsider address the students without the prior permission in writing from the Vice Chancellor.",
+                    "metadata": {
+                        "source_page": 25,
+                        "page_start": 59,
+                        "index": true,
+                        "content_type": "prose",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "academic_year": "2023-24",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "doc_type": "rules_regulations",
+                        "page_end": 59,
+                        "audience": "students",
+                        "section": "11. STANDING ORDERS FOR CONDUCT AND BEHAVIOUR",
+                        "chunk_id": "ffdedeaa06d3"
+                    },
+                    "distance": 0.3897021412849426,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG003",
+            "question": "How much weightage is given to T1?",
+            "expected_answer": "T1 carries 15% weightage.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr": 0.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Allotment of Marks:]\n| col1 | T-1 | T-2 | T-3 |\n|---|---|---|---|\n| Percentage of marks | 15 | 25 | 35 |",
+                    "metadata": {
+                        "audience": "students",
+                        "page_start": 40,
+                        "chunk_id": "86938847a630",
+                        "academic_year": "2023-24",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "index": true,
+                        "doc_type": "rules_regulations",
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t01",
+                        "page_end": 40,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Allotment of Marks:",
+                        "content_type": "table",
+                        "source_page": 6,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf"
+                    },
+                    "distance": 0.5435031652450562,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\n| col1 | T-1 | T-2 | T-3 |\n|---|---|---|---|\n| Duration in Hours | 1 | 1 1⁄2 | 2 |",
+                    "metadata": {
+                        "index": true,
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t02",
+                        "doc_type": "rules_regulations",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "source_page": 6,
+                        "audience": "students",
+                        "content_type": "table",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "academic_year": "2023-24",
+                        "chunk_id": "c6e6e9a335bd",
+                        "page_end": 40,
+                        "page_start": 40,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters."
+                    },
+                    "distance": 0.5588157773017883,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Allotment of Marks:]\ncol1: Percentage of marks; T-1: 15; T-2: 25; T-3: 35.",
+                    "metadata": {
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t01",
+                        "audience": "students",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Allotment of Marks:",
+                        "index": true,
+                        "page_start": 40,
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "source_page": 6,
+                        "chunk_id": "33b050d874e0",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 40,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "content_type": "table_row"
+                    },
+                    "distance": 0.5596566200256348,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\nSyllabi Coverage:\n(i) T-1: Syllabi covered upto T-1.\n(ii) T-2: Syllabi covered upto T-2.\n(iii) T-3: Complete Syllabi\nMandatory: -It is mandatory for every student to appear in T-3 examinations to be declared passed in that course.",
+                    "metadata": {
+                        "source_page": 7,
+                        "page_end": 41,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "doc_type": "rules_regulations",
+                        "academic_year": "2023-24",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "chunk_id": "4f675473254b",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_start": 41,
+                        "index": true,
+                        "audience": "students",
+                        "content_type": "prose"
+                    },
+                    "distance": 0.5693086385726929,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > 5.1Theory Coursec]\nOur There shall generally be three examinations. These shall have a total weightage of 75 %; the balance 25% shall be allocated to Assignments, Quizzes, Homework, Regularity in Attendance etc. by the Course Coordinator/respective faculty. Allotment of marks, duration of each Examination and coverage of Syllabi will be as under:-",
+                    "metadata": {
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > 5.1Theory Coursec",
+                        "page_start": 40,
+                        "audience": "students",
+                        "content_type": "prose",
+                        "chunk_id": "b3303f3735bf",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "index": true,
+                        "page_end": 40,
+                        "source_page": 6,
+                        "doc_type": "rules_regulations",
+                        "academic_year": "2023-24"
+                    },
+                    "distance": 0.5759079456329346,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG004",
+            "question": "What is the duration of T2?",
+            "expected_answer": "T2 has a duration of 1.5 hours.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr": 0.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\n| col1 | T-1 | T-2 | T-3 |\n|---|---|---|---|\n| Duration in Hours | 1 | 1 1⁄2 | 2 |",
+                    "metadata": {
+                        "content_type": "table",
+                        "doc_type": "rules_regulations",
+                        "page_start": 40,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t02",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "page_end": 40,
+                        "audience": "students",
+                        "academic_year": "2023-24",
+                        "chunk_id": "c6e6e9a335bd",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "index": true,
+                        "source_page": 6
+                    },
+                    "distance": 0.4895409345626831,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\nSyllabi Coverage:\n(i) T-1: Syllabi covered upto T-1.\n(ii) T-2: Syllabi covered upto T-2.\n(iii) T-3: Complete Syllabi\nMandatory: -It is mandatory for every student to appear in T-3 examinations to be declared passed in that course.",
+                    "metadata": {
+                        "page_end": 41,
+                        "page_start": 41,
+                        "audience": "students",
+                        "chunk_id": "4f675473254b",
+                        "doc_type": "rules_regulations",
+                        "index": true,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "academic_year": "2023-24",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "prose",
+                        "source_page": 7,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters."
+                    },
+                    "distance": 0.5131734609603882,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\ncol1: Duration in Hours; T-1: 1; T-2: 1 1⁄2; T-3: 2.",
+                    "metadata": {
+                        "audience": "students",
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t02",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "page_end": 40,
+                        "page_start": 40,
+                        "academic_year": "2023-24",
+                        "index": true,
+                        "content_type": "table_row",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "source_page": 6,
+                        "chunk_id": "350d73647698",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "doc_type": "rules_regulations"
+                    },
+                    "distance": 0.5297890305519104,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: odd\nRecord type: Academic schedule\nEvent: Test 2 (T-2)\nDate or schedule: 12–17 October 2026\nAudience: Not specified",
+                    "metadata": {
+                        "event_id": "odd_015",
+                        "date_text": "12–17 October 2026",
+                        "semester": "odd",
+                        "index": true,
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\odd_semester_2026\\academic_schedule.json",
+                        "calendar_category": "academic_schedule",
+                        "academic_year": "2026-2027",
+                        "content_type": "calendar_record",
+                        "audience": "Not specified",
+                        "event": "Test 2 (T-2)",
+                        "doc": "academic_schedule.json",
+                        "doc_type": "academic_calendar",
+                        "chunk_id": "calendar_odd_odd_015"
+                    },
+                    "distance": 0.5664162635803223,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: Test 2 (T-2)\nDate or schedule: 29 March–3 April 2027\nAudience: Not specified",
+                    "metadata": {
+                        "audience": "Not specified",
+                        "date_text": "29 March–3 April 2027",
+                        "event_id": "even_015",
+                        "calendar_category": "academic_schedule",
+                        "index": true,
+                        "academic_year": "2026-2027",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "chunk_id": "calendar_even_even_015",
+                        "doc_type": "academic_calendar",
+                        "doc": "academic_schedule.json",
+                        "semester": "even",
+                        "event": "Test 2 (T-2)",
+                        "content_type": "calendar_record"
+                    },
+                    "distance": 0.5752338171005249,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG005",
+            "question": "Is appearing in T3 mandatory?",
+            "expected_answer": "Yes, appearing in T3 is mandatory.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr": 0.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]\nSyllabi Coverage:\n(i) T-1: Syllabi covered upto T-1.\n(ii) T-2: Syllabi covered upto T-2.\n(iii) T-3: Complete Syllabi\nMandatory: -It is mandatory for every student to appear in T-3 examinations to be declared passed in that course.",
+                    "metadata": {
+                        "page_start": 41,
+                        "index": true,
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "content_type": "prose",
+                        "source_page": 7,
+                        "page_end": 41,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "academic_year": "2023-24",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "chunk_id": "4f675473254b"
+                    },
+                    "distance": 0.40832483768463135,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement]\n(a) A student must have a minimum attendance of 80% in a course during a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-3examinations. The course coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor.\n(b) If the attendance profile of a student is unsatisfactory (as given in therules below), he/she will not be permitted to appear in the theory examination. Such student shall not be allowed to take the supplementary examination.",
+                    "metadata": {
+                        "index": true,
+                        "academic_year": "2023-24",
+                        "page_start": 46,
+                        "content_type": "prose",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.9 Grading for Failing to Meet Attendance Requirement",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_end": 47,
+                        "source_page": "12-13",
+                        "chunk_id": "1314764fbe1f",
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf"
+                    },
+                    "distance": 0.458850622177124,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (II) Eligibility for Appearing in Supplementary Examination]\n(a) Supplementary examination shall be allowed fortheory & lab courses in a semester as per following conditions:-\n(i) Theory Course:Student who has appeared in T-3 and awarded‘F’Grade will be allowed to appear in the supplementary examination.\n(ii) Lab Courses:Student awarded ‘F’ Grade, will be allowed for the supplementary examination foronly onelaboratory course in a semester. The student will have to perform specified experiments before being tested.\n(b) Student unable to appear in T-3 due to medical or any other genuine reason may also be allowed to appear in SE with approval of the Vice Chancellor.\n(c) Student who is not permitted to appear in the theory examination due to shortfall of attendance will not be eligible to appear in supplementary examination.",
+                    "metadata": {
+                        "academic_year": "2023-24",
+                        "index": true,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_end": 47,
+                        "page_start": 47,
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "source_page": 13,
+                        "content_type": "prose",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (II) Eligibility for Appearing in Supplementary Examination",
+                        "chunk_id": "338e55e7e74b"
+                    },
+                    "distance": 0.48150306940078735,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (III) Student will not be allowed in the supplementary examinations in theory courses, if]\nhe/she:-\n(a) Has been detained from appearing in T-3 due to shortfall in attendance.\n(b) Has been awarded‘0’ (zero)marks and consequently awarded‘F’ (fail)grade due to use of unfair means in T-3.\n(c) Has been withdrawn from the semester study for any reason.",
+                    "metadata": {
+                        "academic_year": "2023-24",
+                        "chunk_id": "7a211da92573",
+                        "index": true,
+                        "page_end": 47,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "source_page": 13,
+                        "page_start": 47,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "prose",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (III) Student will not be allowed in the supplementary examinations in theory courses, if",
+                        "audience": "students",
+                        "doc_type": "rules_regulations"
+                    },
+                    "distance": 0.4857144355773926,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules]\n(a) All students are expected to be present in every lecture, tutorial, practical or drawing class scheduled for them.\n(b) A student must have a minimum attendance of 80% in a courseduring a semester, in lectures and tutorials taken together. A student with less than 80% attendance in a course may be detained from appearing in T-1, T-2 and T-3 Examinations. The Course Coordinator while awarding the grades will take into account the consolidated attendance record for the whole semester. Minimum attendance requirement can be varied on the discretion of the Vice Chancellor, but past precedence cannot be quoted for permitting students at lower percentage. If cut off for detention in examination is placed below 80%, it will include all considerations and no separate grace on medical reasons will be granted.\n(c) In order to maintain the attendance record of a particular course, a roll call shall be taken in every scheduled lecture, tutorial andpractical class.\n(d) For the purpose of attendance, every scheduled practical class will be counted as one unit irrespective of the number of contact hours.\n(e) Students/parents are advised to monitor the attendance in webkiosk from time to time. Shortfall in attendance will also be intimated to parents periodically by SMS on their registered mobile number.\n(f) Students are warned not to delay their registration at the beginning of the semester.",
+                    "metadata": {
+                        "doc_type": "rules_regulations",
+                        "section": "7. ATTENDANCE REQUIREMENTS > 7.2 Attendance Rules",
+                        "academic_year": "2023-24",
+                        "page_start": 50,
+                        "audience": "students",
+                        "page_end": 50,
+                        "source_page": 16,
+                        "chunk_id": "36d9f8d6a4bd",
+                        "index": true,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "content_type": "prose"
+                    },
+                    "distance": 0.4885411262512207,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG006",
+            "question": "How is CGPA converted into percentage?",
+            "expected_answer": "Percentage is calculated by multiplying CGPA by 10.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                1
+            ],
+            "covered_expected_pages": [
+                46
+            ],
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.8 Conversion of Grades into Percentages]\nThe performance of the student is measured in terms of CGPA on a 10 point scale as defined above in the Section 5.7. However, on request from the Indian Industry and overseas institutes querying on percentage obtained by students, a mathematical formula for conversion of CGPA to equivalent percentage has been adopted and same is approved by the Academic council of the University. The equated percentage shall be equivalent to CGPA X 10.",
+                    "metadata": {
+                        "chunk_id": "4741c8eaaa76",
+                        "index": true,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "content_type": "prose",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 46,
+                        "academic_year": "2023-24",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.8 Conversion of Grades into Percentages",
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "page_start": 46,
+                        "source_page": 12
+                    },
+                    "distance": 0.2955476641654968,
+                    "relevant": true
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance]\nThe performance of a student will be evaluated in terms of twoindices, viz., the Semester Grade Point Average (SGPA) which is the Grade point Average for a semester and Cumulative Grade PointAverage (CGPA) which is the Grade Point Average for all thecompleted semesters at any point in time. The SGPA is calculated onthe basis of grades obtained in all courses, except audit courses,registered for in the semester.\n[Formula/equation here - see the original page image; the words that follow explain its symbols.]\n  Ci x Gi\n[Formula/equation here - see the original page image; the words that follow explain its symbols.]\nWhere\nCi = Credits of the registered subject Gi = Grade point awarded to the student in the registered subject S = Total number of registered subjects in the semester, except audit courses The overall Grade of a student in the program of study upto the end of a particular semester shall be called Cumulative Grade PointAverage (CGPA). CGPA shall be calculated on the basis of all grades, except audit courses, obtained in all completed semesters as follows:\n[Formula/equation here - see the original page image; the words that follow explain its symbols.]\n  Ci x Gi\n[Formula/equation here - see the original page image; the words that follow explain its symbols.]\nWhere",
+                    "metadata": {
+                        "doc_type": "rules_regulations",
+                        "audience": "students",
+                        "page_start": 42,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "index": true,
+                        "page_end": 43,
+                        "source_page": "8-9",
+                        "academic_year": "2023-24",
+                        "chunk_id": "e9efd9442b9e",
+                        "content_type": "prose"
+                    },
+                    "distance": 0.39061397314071655,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance > I Semester]\nSubject Course Code Credits (1) (2): CGPA (I semester); Grade Points (5): =; col6: 6.",
+                    "metadata": {
+                        "academic_year": "2023-24",
+                        "source_page": 9,
+                        "content_type": "table_row",
+                        "audience": "students",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_start": 43,
+                        "table_id": "JUET_Academic_System_Standing_Orders_RAG_Ready_t05",
+                        "page_end": 43,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance > I Semester",
+                        "index": true,
+                        "chunk_id": "834ad622c985",
+                        "doc_type": "rules_regulations"
+                    },
+                    "distance": 0.4669904112815857,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 6.  CONDITIONS FOR PASS AND PROGRESSION]\nA student must have CGPA of at least4.5forUnder-Graduate coursesand5.0 for Post-Graduate Coursesat the end of the year (after even semester in each year) to be declared promoted to the next year.In case of failure, the student will be required to repeat the year.",
+                    "metadata": {
+                        "source_page": 14,
+                        "section": "6.  CONDITIONS FOR PASS AND PROGRESSION",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "prose",
+                        "audience": "students",
+                        "chunk_id": "d06e26a6fe64",
+                        "page_start": 48,
+                        "academic_year": "2023-24",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_end": 48,
+                        "index": true,
+                        "doc_type": "rules_regulations"
+                    },
+                    "distance": 0.4812666177749634,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance > IInd Semester]\nCredits Registered in the II semester (total of column 2 ) = 23 Point secured in the II semester (total of column 6) = 124 SGPA (II semester) = 5.4 CGPA (II semester) = (139+124) / (23+23) = 5.7",
+                    "metadata": {
+                        "index": true,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_start": 44,
+                        "source_page": 10,
+                        "content_type": "prose",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "chunk_id": "bc5599ea75cf",
+                        "academic_year": "2023-24",
+                        "page_end": 44,
+                        "doc_type": "rules_regulations",
+                        "audience": "students",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.4 Evaluation of Performance > IInd Semester"
+                    },
+                    "distance": 0.4858980178833008,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG007",
+            "question": "How many weeks are there in a typical semester?",
+            "expected_answer": "A typical semester has 16 weeks, including 15 teaching weeks.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                1
+            ],
+            "covered_expected_pages": [
+                50
+            ],
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 7. ATTENDANCE REQUIREMENTS > 7.1 Semester Duration]\nA semester will be of approximately 16 weeks duration. Of these, about 15 weeks will be available for actual teaching/learning process. Thus a 3-1course shall have 45 hours of theory, 15 tutorials while, 0-0-2practical/lab course will have 30 hours of practical work.",
+                    "metadata": {
+                        "chunk_id": "a525171002f8",
+                        "content_type": "prose",
+                        "doc_type": "rules_regulations",
+                        "page_start": 50,
+                        "index": true,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "section": "7. ATTENDANCE REQUIREMENTS > 7.1 Semester Duration",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "audience": "students",
+                        "page_end": 50,
+                        "source_page": 16,
+                        "academic_year": "2023-24"
+                    },
+                    "distance": 0.3265162706375122,
+                    "relevant": true
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)]\nOn approval of the Vice Chancellor, Summer Courses may be run for only those students who fail in not more than three theory papers. The course will be run for minimum 6 weeks duration with conduct of 42/56 classes in 3/4 credit courses. Minimum attendance required will be 80%. No grace of medical or any other reason will be granted. The student will be tested by conducting two examinations in the pattern of ST1 & ST2. There will be no supplementary examinations or retest for failure/ absentee cases.",
+                    "metadata": {
+                        "index": true,
+                        "page_start": 48,
+                        "chunk_id": "fbf01f2c8eec",
+                        "academic_year": "2023-24",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 48,
+                        "source_page": 14,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)",
+                        "doc_type": "rules_regulations",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "audience": "students",
+                        "content_type": "prose"
+                    },
+                    "distance": 0.4169914126396179,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VII) Compressed Semester (CS)]\nCompressed semester may be conducted for final year students who have been placed in Industry under specific situations when the Industry requires the students to do the final semester project in the Industry. In such cases, the course work can be scheduled in initial months of the semester (January & February) and project work can be carried out, after completion of course work, in Industry where the student is placed. However, total number of classes to be held and coverage of courses must be same, as in usual semester, without compromising on any aspect. Thus the course work will be ‘compressed’ in the one half of the semester, enabling the students to complete the project in the Industry in other half of the semester. The compressed semester will be run on the approval of the Vice Chancellor. Mandatory attendance requirement for successfully passing in Compressed Semester is 80%. Such students will have to undergo final Viva-voce examination in the university as per dates intimated to them.",
+                    "metadata": {
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VII) Compressed Semester (CS)",
+                        "index": true,
+                        "page_start": 48,
+                        "content_type": "prose",
+                        "page_end": 48,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "doc_type": "rules_regulations",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "audience": "students",
+                        "chunk_id": "b72e42be4c65",
+                        "source_page": 14,
+                        "academic_year": "2023-24"
+                    },
+                    "distance": 0.4404674768447876,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Vacation\nVacation: Mid Semester Break (Holi)\nFrom: 20 March 2027\nTo: 26 March 2027\nAudience: Students",
+                    "metadata": {
+                        "event_id": "even_v01",
+                        "doc_type": "academic_calendar",
+                        "chunk_id": "calendar_even_even_v01",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\vacations.json",
+                        "academic_year": "2026-2027",
+                        "doc": "vacations.json",
+                        "event": "Mid Semester Break (Holi)",
+                        "audience": "Students",
+                        "semester": "even",
+                        "date_text": "20 March 2027 to 26 March 2027",
+                        "calendar_category": "vacations",
+                        "content_type": "calendar_record",
+                        "index": true
+                    },
+                    "distance": 0.4468086361885071,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: odd\nRecord type: Vacation\nVacation: Mid Semester Break (Deepawali)\nFrom: 6 November 2026\nTo: 14 November 2026\nAudience: Students",
+                    "metadata": {
+                        "audience": "Students",
+                        "event": "Mid Semester Break (Deepawali)",
+                        "date_text": "6 November 2026 to 14 November 2026",
+                        "academic_year": "2026-2027",
+                        "index": true,
+                        "doc_type": "academic_calendar",
+                        "semester": "odd",
+                        "event_id": "odd_v01",
+                        "content_type": "calendar_record",
+                        "calendar_category": "vacations",
+                        "chunk_id": "calendar_odd_odd_v01",
+                        "doc": "vacations.json",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\odd_semester_2026\\vacations.json"
+                    },
+                    "distance": 0.4504409432411194,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG008",
+            "question": "How many additional courses can a student register for?",
+            "expected_answer": "A student can register for up to two additional courses.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                1
+            ],
+            "covered_expected_pages": [
+                39,
+                40
+            ],
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.1 Lower and Upper Cut-Offs for Registered Credits]\n(a) A student shall register, on the advice of the faculty, for the credits equivalent to a maximum of two additional courses other than the number of credits offered in that regular semester including courses of minor specialization of Honours programme (if any).\n(b) On recommendation of the Dean (Academics) a student may be allowed to register for additional credits [beyond the upper limit defined in 4.1 (a)] in a semester depending on the specific needs of the Undergraduate Programme. In such cases permission is to be taken from the Vice Chancellor.\n(c) The student must first register for all backlog courses of corresponding semester followed by the normal semester courses up-to the maximum number of credits specified for that semester.\n(d) A student can register for up to a maximum of three theory and one lab course for the summer course(if conducted) subject to the requirements laid down for this purpose.\n(e) A student shall not be permitted to register for a course unless he/she passes the course which is a pre-requisite to that course.\n(f) Once a student has been awarded a grade for any registered course, he/she cannot again register for the same course. There is no provision for improvement of grades in the University.",
+                    "metadata": {
+                        "audience": "students",
+                        "page_end": 40,
+                        "chunk_id": "8cbf49029f9d",
+                        "source_page": "5-6",
+                        "doc_type": "rules_regulations",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "academic_year": "2023-24",
+                        "content_type": "prose",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "index": true,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.1 Lower and Upper Cut-Offs for Registered Credits",
+                        "page_start": 39
+                    },
+                    "distance": 0.24363070726394653,
+                    "relevant": true
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.2 Minimum Number of Students to be registered in a Course/ Minor Specialization]\nAn Undergraduate Programme or a Branch shall run only if there is a minimum registration of 30 students in that course/ minor specialization. Under special circumstances, an Elective Course/minor specialization may be run with a lesser number with prior permission of the Vice Chancellor.",
+                    "metadata": {
+                        "page_start": 40,
+                        "page_end": 40,
+                        "content_type": "prose",
+                        "index": true,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.2 Minimum Number of Students to be registered in a Course/ Minor Specialization",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "source_page": 6,
+                        "academic_year": "2023-24",
+                        "chunk_id": "cbf03bf52daf",
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters."
+                    },
+                    "distance": 0.33157241344451904,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)]\nOn approval of the Vice Chancellor, Summer Courses may be run for only those students who fail in not more than three theory papers. The course will be run for minimum 6 weeks duration with conduct of 42/56 classes in 3/4 credit courses. Minimum attendance required will be 80%. No grace of medical or any other reason will be granted. The student will be tested by conducting two examinations in the pattern of ST1 & ST2. There will be no supplementary examinations or retest for failure/ absentee cases.",
+                    "metadata": {
+                        "audience": "students",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (VI) Summer Courses (SC)",
+                        "chunk_id": "fbf01f2c8eec",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_end": 48,
+                        "source_page": 14,
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "index": true,
+                        "page_start": 48,
+                        "content_type": "prose"
+                    },
+                    "distance": 0.35433608293533325,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses]\n(a) A student shall have the option to add-on or delete courses from the list of registered courses on or before a date notified in the Academic Calendar or as notified.\n(b) A student may also be allowed to withdraw from a course up to one week after the commencement of the Semester. For this purpose, the student has to submit his/her application on a prescribed form,available in the Academic Section of the University.\n4.4 No students will be allowed to register after 25 working days from the date of initial date of registration. Such students can register only in next semester.\n5.THE EXAMINATION & EVALUATION SYSTEM\nThe evaluation system of the university is oriented to encourage the academic qualities listed above. The university follows a continuous evaluation policy. This is to train the student to put in sustained and disciplined work over the entire period of study.",
+                    "metadata": {
+                        "source_page": 6,
+                        "doc_type": "rules_regulations",
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses",
+                        "audience": "students",
+                        "index": true,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "academic_year": "2023-24",
+                        "page_start": 40,
+                        "chunk_id": "e003ef6ba6b6",
+                        "content_type": "prose",
+                        "page_end": 40,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf"
+                    },
+                    "distance": 0.3640984296798706,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (II) Eligibility for Appearing in Supplementary Examination]\n(a) Supplementary examination shall be allowed fortheory & lab courses in a semester as per following conditions:-\n(i) Theory Course:Student who has appeared in T-3 and awarded‘F’Grade will be allowed to appear in the supplementary examination.\n(ii) Lab Courses:Student awarded ‘F’ Grade, will be allowed for the supplementary examination foronly onelaboratory course in a semester. The student will have to perform specified experiments before being tested.\n(b) Student unable to appear in T-3 due to medical or any other genuine reason may also be allowed to appear in SE with approval of the Vice Chancellor.\n(c) Student who is not permitted to appear in the theory examination due to shortfall of attendance will not be eligible to appear in supplementary examination.",
+                    "metadata": {
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_start": 47,
+                        "chunk_id": "338e55e7e74b",
+                        "academic_year": "2023-24",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "audience": "students",
+                        "content_type": "prose",
+                        "doc_type": "rules_regulations",
+                        "source_page": 13,
+                        "index": true,
+                        "section": "4. REGISTRATION FOR COURSE CREDITS > 5.10 Supplementary Examinations > (II) Eligibility for Appearing in Supplementary Examination",
+                        "page_end": 47
+                    },
+                    "distance": 0.4166707396507263,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG009",
+            "question": "What are the hostel curfew timings for boys and girls?",
+            "expected_answer": "The boys hostel curfew is 11 PM and the girls hostel curfew is 9:30 PM.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [
+                3
+            ],
+            "covered_expected_pages": [
+                63,
+                64
+            ],
+            "precision_at_k": 0.2,
+            "recall_at_k": 0.6666666666666666,
+            "mrr": 0.3333333333333333,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 15. STANDING ORDERS FOR HOSTELLERS]\ndisciplinary action taken against them.\n(e) Students are NOT allowed to conduct birthday or any other party inside the hostel premises at any time.\n\n15.35 All students are required to be return back inside the campus by 07:00PM. Those coming late will invite disciplinary action by way of deduction of disciplinary marks if found guilty. The student will be expelled from the Hostel forthwith in case of repeated offences. Students going out on overnight stay, out-pass will be allowed entry in the campus only after 07:00 AM.\n15.36 Students staying in the Hostel may visit their parents & LGs provided name, address & phone Nos. are registered with the warden’s office, on weekends by obtaining an out pass. Out pass during week days will not normally be given unless there is an emergency. Delay in returning back for any reason whatsoever must be notified to the Warden immediately and his/her permission sought.\n15.37All the students are charged Hostel fee for the semester, as such they must completely vacate their rooms within three days of conclusion of the semester. Any stay beyond that without written permission of a competent authority shall attract disciplinary action and payment at enhanced rates or on rates as specified by the authority for bothboarding as well as lodging.\n15.38Students are forbidden from use of fire crackers and colours inside the hostels during Diwali & Holi respectively.",
+                    "metadata": {
+                        "academic_year": "2023-24",
+                        "doc_type": "rules_regulations",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "section": "15. STANDING ORDERS FOR HOSTELLERS",
+                        "audience": "students",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "prose",
+                        "index": true,
+                        "page_start": 64,
+                        "chunk_id": "cc20cac87be9",
+                        "source_page": 30,
+                        "page_end": 64
+                    },
+                    "distance": 0.38162368535995483,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 15. STANDING ORDERS FOR HOSTELLERS]\nas well as lodging.\n15.38Students are forbidden from use of fire crackers and colours inside the hostels during Diwali & Holi respectively.\n\n15.39Student found guilty of serious offences such as fighting/quarrelling, consuming alcohol, being in possession of either weapons or causing serious threats to fellow students will be expelled/suspended from hostel with immediate effect without prejudice to further disciplinary action.\n15.40Instructions/Standing orders for Hostellers will also be applicable for all non-hostellers. All nonhostellers are strictly prohibited to visit or staying in any hostel, Annapurna etc. However they may avail the facility of Annapurna (on requirement) with coupon facility. They are required to leave the campus by 07:00 PM every day.\n15.41Notwithstanding their orders; special instructions/orders will be issued from time to time, such instructions/orders will supersede the relevant instructions contained in their orders.\n15.42Boys & Girls students are forbidden to visit each other’s hostels. Students are also not permitted to visit seniors/others students hostels/rooms.\n15.43 Students are not allowed for taking loan money from fellow students as may lead to unpleasant situation later.\n15.44 Students are forbidden from bringing outside food into campus. Consumption of non vegetarian food by the students will invite severe disciplinary action.",
+                    "metadata": {
+                        "content_type": "prose",
+                        "doc_type": "rules_regulations",
+                        "page_end": 65,
+                        "academic_year": "2023-24",
+                        "section": "15. STANDING ORDERS FOR HOSTELLERS",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "page_start": 64,
+                        "audience": "students",
+                        "index": true,
+                        "chunk_id": "5577af5bcde4",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "source_page": "30-31"
+                    },
+                    "distance": 0.3927809000015259,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 15. STANDING ORDERS FOR HOSTELLERS]\nbe liable to disciplinary action. Unauthorizedoccupation / shelter to any outsider will be reported to local administration for suitable action.\n\n15.25With the permission of the Warden, girl students may be permitted togo out of campus in batches of three or more but not singly, for shopping,purchases etc. This is for their own safety.\n15.26 All students must be present in their respective hostel rooms from 11:00 PM (9:30 PM for girl students) to 05:30 AMunless specifically permitted to stay out in the night and for a specific reason in writing by the Registrar/ Warden.\n15.27Any student, who does not occupy the Hostel room allotted to him within seven days of his registration, shall lose the Hostel seat and the same may be allocated to the next student in the queue.\n15.28 Students will be charged for Boarding and Lodging beyond thesemester at the rates as decided by the management.\n15.29 All students are advised not to go to any other place except their home when on leave/ out pass from the campus.\n15.30All students staying in the hostels with permission of the Registrar during summer vacations shall have to abide by the Hostel Rules in vogue and pay the required hostel fee.\n15.31Students are required to observe the mess timings religiously. They will be denied entry & food beyond the prescribed timings.\n15.32The University Cafeteria provides cooked/non cooked snacks and soft beverages for students. Students are encouraged to use this facility.",
+                    "metadata": {
+                        "section": "15. STANDING ORDERS FOR HOSTELLERS",
+                        "content_type": "prose",
+                        "audience": "students",
+                        "doc_type": "rules_regulations",
+                        "index": true,
+                        "academic_year": "2023-24",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "chunk_id": "5d50bf0aa6e9",
+                        "source_page": "29-30",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "page_start": 63,
+                        "page_end": 64
+                    },
+                    "distance": 0.39293307065963745,
+                    "relevant": true
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 15. STANDING ORDERS FOR HOSTELLERS]\nUniversity Cafeteria provides cooked/non cooked snacks and soft beverages for students. Students are encouraged to use this facility.\n\n15.33 Ragging in any form are unlawful and strictly prohibited. Student found ragging may be expelled from the Hostel as well as the University. FIR will also be lodged against student indulging in ragging.\n15.34In order to avoid incidents of ragging & fighting among the students and to maintain peace in the campus, following instructions will be followed by the hostellers:-\n(a) Inter hostel movement of the students is banned from 10:00 PM to 6:00 AM in all hostels.\n(b) Above is equally applicable to Girls Hostel i.e. where one batch students will not visit hostel of junior/ seniors batches.\n(c) Students indulging in arson, violence, ragging and causing nuisance in hostel will be expelled from hostel with immediate effect by the respective wardens.\n(d) Students found armed with rods, chains, sticks or any other such implements will be summarily expelled from the hostel by the wardens and severe disciplinary action taken against them.\n(e) Students are NOT allowed to conduct birthday or any other party inside the hostel premises at any time.",
+                    "metadata": {
+                        "section": "15. STANDING ORDERS FOR HOSTELLERS",
+                        "doc_type": "rules_regulations",
+                        "content_type": "prose",
+                        "page_start": 64,
+                        "index": true,
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "academic_year": "2023-24",
+                        "page_end": 64,
+                        "audience": "students",
+                        "source_page": 30,
+                        "chunk_id": "4beeee9035aa"
+                    },
+                    "distance": 0.4051670432090759,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 19. SAFETY INSTRUCTIONS FOR GIRL STUDENTS]\n19.1 Do not go out of the campus alone. Be in a group of minimum three or four girls and be back in campus by 7.00 PM without fail.\n19.2 Do not go alone with a boy outside the campus. Always be in company of fellow girl students.\n19.3 Do not go to Bhopal, Indore, Gwalior etc. without permission of your parents and be in a group of 5-6 girl students.\n19.4 Do not develop in appropriate relations with any male person in the campus.\n19.5 Always remain properly and decently dressed.\n19.6 Avoid going to places of dubious nature.\n19.7 Do not take lift in vehicles of strangers.\n19.8 Remain in Academic Block or your hostel during day time. Do not go to isolated places or areas under construction.\n19.9 Girl ‘day scholars’ are requested to remain inside the campus after coming from home. They should not loiter outside the campus.\n19.10Report cases of harassment, if any, to your HOD or Registrar or Warden (GH) or Chairperson of Woman Harassment Committee.",
+                    "metadata": {
+                        "chunk_id": "318925d5a0c5",
+                        "content_type": "prose",
+                        "section": "19. SAFETY INSTRUCTIONS FOR GIRL STUDENTS",
+                        "page_end": 67,
+                        "page_start": 67,
+                        "index": true,
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "audience": "students",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "academic_year": "2023-24",
+                        "source_page": 33,
+                        "doc_type": "rules_regulations"
+                    },
+                    "distance": 0.4353983998298645,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG010",
+            "question": "What is the caution money for B.Tech students?",
+            "expected_answer": "The caution money is Rs. 20,000 and is refundable.",
+            "answerable": true,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr": 0.0,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET Fee Structure AY 2026-27 RAG Ready > 3. NRI Students — B.Tech Per Year]\nFee component: Caution Money; Amount: ₹20,000 one time; refundable.",
+                    "metadata": {
+                        "page_end": 2,
+                        "audience": "students",
+                        "doc_type": "fee_structure",
+                        "index": true,
+                        "section": "3. NRI Students — B.Tech Per Year",
+                        "page_start": 2,
+                        "year": "2026-27",
+                        "content_type": "table_row",
+                        "doc": "JUET_Fee_Structure_AY_2026-27_RAG_Ready.pdf",
+                        "academic_year": "2026-27",
+                        "table_id": "JUET_Fee_Structure_AY_2026_27_RAG_Ready_t04",
+                        "chunk_id": "084c08084e30"
+                    },
+                    "distance": 0.368036150932312,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET Fee Structure AY 2026-27 RAG Ready > 3. NRI Students — B.Tech Per Year]\nThe supplied information lists annual tuition and development fees in USD, while one-time caution money and counselling charges are listed in INR.",
+                    "metadata": {
+                        "chunk_id": "e7257014c484",
+                        "doc": "JUET_Fee_Structure_AY_2026-27_RAG_Ready.pdf",
+                        "academic_year": "2026-27",
+                        "page_end": 2,
+                        "audience": "students",
+                        "page_start": 2,
+                        "section": "3. NRI Students — B.Tech Per Year",
+                        "content_type": "prose",
+                        "year": "2026-27",
+                        "doc_type": "fee_structure",
+                        "index": true
+                    },
+                    "distance": 0.37122172117233276,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET Fee Structure AY 2026-27 RAG Ready > 2. Other Fees — Indian Students]\nCharge: Caution Money; Payment type: One time; refundable; B.Tech: ₹20,000; BBA: ₹5,000; Diploma: ₹5,000; M.Tech: ₹5,000; M.Sc: ₹5,000; Ph.D: ₹5,000.",
+                    "metadata": {
+                        "doc_type": "fee_structure",
+                        "page_end": 2,
+                        "audience": "students",
+                        "doc": "JUET_Fee_Structure_AY_2026-27_RAG_Ready.pdf",
+                        "year": "2026-27",
+                        "content_type": "table_row",
+                        "index": true,
+                        "page_start": 2,
+                        "table_id": "JUET_Fee_Structure_AY_2026_27_RAG_Ready_t02",
+                        "section": "2. Other Fees — Indian Students",
+                        "academic_year": "2026-27",
+                        "chunk_id": "551e613b914c"
+                    },
+                    "distance": 0.37257736921310425,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET Fee Structure AY 2026-27 RAG Ready > 2. Other Fees — Indian Students]\nCharge: Caution Money; Payment type: One time; refundable; B.Tech: ₹20,000; BBA: ₹5,000; Diploma: ₹5,000; M.Tech: ₹5,000; M.Sc: ₹5,000; Ph.D: ₹5,000.",
+                    "metadata": {
+                        "chunk_id": "a5800f94d684",
+                        "academic_year": "2026-27",
+                        "table_id": "JUET_Fee_Structure_AY_2026_27_RAG_Ready_t03",
+                        "doc_type": "fee_structure",
+                        "doc": "JUET_Fee_Structure_AY_2026-27_RAG_Ready.pdf",
+                        "section": "2. Other Fees — Indian Students",
+                        "year": "2026-27",
+                        "audience": "students",
+                        "page_start": 2,
+                        "index": true,
+                        "content_type": "table_row",
+                        "page_end": 2
+                    },
+                    "distance": 0.37257736921310425,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Fee Structure AY 2026-27 RAG Ready > 2. Other Fees — Indian Students]\n| Charge | Payment type | B.Tech | BBA | Diploma | M.Tech | M.Sc | Ph.D |\n|---|---|---|---|---|---|---|---|\n| Caution Money | One time; refundable | ₹20,000 | ₹5,000 | ₹5,000 | ₹5,000 | ₹5,000 | ₹5,000 |\n| Counselling | One time; non-refundable | ₹25,000 | ₹5,000 | ₹5,000 | ₹15,000 | ₹10,000 | Not specified |\n| Charges |  |  |  |  |  |  |  |",
+                    "metadata": {
+                        "section": "2. Other Fees — Indian Students",
+                        "table_id": "JUET_Fee_Structure_AY_2026_27_RAG_Ready_t03",
+                        "doc_type": "fee_structure",
+                        "page_start": 2,
+                        "year": "2026-27",
+                        "index": true,
+                        "page_end": 2,
+                        "chunk_id": "06b98592be69",
+                        "doc": "JUET_Fee_Structure_AY_2026-27_RAG_Ready.pdf",
+                        "audience": "students",
+                        "academic_year": "2026-27",
+                        "content_type": "table"
+                    },
+                    "distance": 0.41534900665283203,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG011",
+            "question": "What is the exact admission application deadline for 2027?",
+            "expected_answer": "The provided documents do not specify the exact admission deadline for 2027.",
+            "answerable": false,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": null,
+            "recall_at_k": null,
+            "mrr": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: Last date to show evaluated T-3 answer scripts; submit results and CO/PO attainment analysis\nDate or schedule: 29 May 2027\nAudience: Not specified",
+                    "metadata": {
+                        "semester": "even",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "doc_type": "academic_calendar",
+                        "audience": "Not specified",
+                        "doc": "academic_schedule.json",
+                        "event_id": "even_029",
+                        "index": true,
+                        "chunk_id": "calendar_even_even_029",
+                        "academic_year": "2026-2027",
+                        "calendar_category": "academic_schedule",
+                        "event": "Last date to show evaluated T-3 answer scripts; submit results and CO/PO attainment analysis",
+                        "date_text": "29 May 2027",
+                        "content_type": "calendar_record"
+                    },
+                    "distance": 0.4286123514175415,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: Supplementary Examination (Even Semester) Registration\nDate or schedule: 12 July 2027\nAudience: Not specified",
+                    "metadata": {
+                        "audience": "Not specified",
+                        "academic_year": "2026-2027",
+                        "event_id": "even_034",
+                        "event": "Supplementary Examination (Even Semester) Registration",
+                        "date_text": "12 July 2027",
+                        "content_type": "calendar_record",
+                        "index": true,
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "semester": "even",
+                        "calendar_category": "academic_schedule",
+                        "chunk_id": "calendar_even_even_034",
+                        "doc_type": "academic_calendar",
+                        "doc": "academic_schedule.json"
+                    },
+                    "distance": 0.4359368085861206,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: New Ph.D. Registration (Even Semester)\nDate or schedule: 4–9 January 2027\nAudience: Ph.D.",
+                    "metadata": {
+                        "doc": "academic_schedule.json",
+                        "chunk_id": "calendar_even_even_002",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "semester": "even",
+                        "audience": "Ph.D.",
+                        "index": true,
+                        "event": "New Ph.D. Registration (Even Semester)",
+                        "date_text": "4–9 January 2027",
+                        "content_type": "calendar_record",
+                        "calendar_category": "academic_schedule",
+                        "event_id": "even_002",
+                        "doc_type": "academic_calendar",
+                        "academic_year": "2026-2027"
+                    },
+                    "distance": 0.444797158241272,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: Next Semester Registration (II, III, IV years)\nDate or schedule: 19 July 2027\nAudience: II, III, IV years",
+                    "metadata": {
+                        "academic_year": "2026-2027",
+                        "date_text": "19 July 2027",
+                        "doc": "academic_schedule.json",
+                        "event_id": "even_038",
+                        "chunk_id": "calendar_even_even_038",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "calendar_category": "academic_schedule",
+                        "content_type": "calendar_record",
+                        "index": true,
+                        "audience": "II, III, IV years",
+                        "semester": "even",
+                        "event": "Next Semester Registration (II, III, IV years)",
+                        "doc_type": "academic_calendar"
+                    },
+                    "distance": 0.44859153032302856,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "JUET Academic Calendar\nAcademic year: 2026-2027\nSemester: even\nRecord type: Academic schedule\nEvent: Makeup Test\nDate or schedule: 10–15 May 2027\nAudience: Not specified",
+                    "metadata": {
+                        "academic_year": "2026-2027",
+                        "content_type": "calendar_record",
+                        "doc_type": "academic_calendar",
+                        "semester": "even",
+                        "doc": "academic_schedule.json",
+                        "audience": "Not specified",
+                        "event": "Makeup Test",
+                        "source": "C:\\Users\\amanb\\desktop\\JUET_College_Chatbot\\data\\raw\\even_semester_2027\\academic_schedule.json",
+                        "index": true,
+                        "chunk_id": "calendar_even_even_019",
+                        "calendar_category": "academic_schedule",
+                        "event_id": "even_019",
+                        "date_text": "10–15 May 2027"
+                    },
+                    "distance": 0.44862473011016846,
+                    "relevant": false
+                }
+            ]
+        },
+        {
+            "id": "RAG012",
+            "question": "What are the exact current library opening and closing times?",
+            "expected_answer": "The provided documents do not specify the exact current library timings.",
+            "answerable": false,
+            "retrieved_count": 5,
+            "relevant_ranks": [],
+            "covered_expected_pages": [],
+            "precision_at_k": null,
+            "recall_at_k": null,
+            "mrr": null,
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "text": "[JUET LRC Library Services RAG Ready > 11. RAG Retrieval Guidance and Metadata]\nMetadata Field: Unspecified details; Value: Opening hours, library location/contact, photocopy rates, account/login instructions,.",
+                    "metadata": {
+                        "section": "11. RAG Retrieval Guidance and Metadata",
+                        "content_type": "doc_guidance",
+                        "doc_type": "library",
+                        "doc": "JUET_LRC_Library_Services_RAG_Ready.pdf",
+                        "audience": "students",
+                        "chunk_id": "b962b950f77d",
+                        "table_id": "JUET_LRC_Library_Services_RAG_Ready_t219",
+                        "index": false,
+                        "page_end": 9,
+                        "page_start": 9
+                    },
+                    "distance": 0.4639415144920349,
+                    "relevant": false
+                },
+                {
+                    "rank": 2,
+                    "text": "[JUET LRC Library Services RAG Ready > 11. RAG Retrieval Guidance and Metadata]\n| Metadata Field | Value |\n|---|---|\n| Institution | JUET, Guna |\n| Unit | Learning Resource Center (LRC) / Library |\n| Topics | Book lending; reference services; inter-library loan; DELNET; SDI; photocopy; current |\n|  | awareness; user awareness; IEEE digital library resources; LRC committee |\n| Source basis | User-provided LRC services text and two user-provided text extracts |\n| Unspecified details | Opening hours, library location/contact, photocopy rates, account/login instructions, |\n|  | and exact subscription access were not supplied |",
+                    "metadata": {
+                        "doc": "JUET_LRC_Library_Services_RAG_Ready.pdf",
+                        "table_id": "JUET_LRC_Library_Services_RAG_Ready_t219",
+                        "section": "11. RAG Retrieval Guidance and Metadata",
+                        "index": false,
+                        "audience": "students",
+                        "page_end": 9,
+                        "chunk_id": "a28db74e10cc",
+                        "content_type": "doc_guidance",
+                        "doc_type": "library",
+                        "page_start": 9
+                    },
+                    "distance": 0.4679602384567261,
+                    "relevant": false
+                },
+                {
+                    "rank": 3,
+                    "text": "[JUET LRC Library Services RAG Ready > 11. RAG Retrieval Guidance and Metadata]\n| Metadata Field | Value |\n|---|---|\n| Institution | JUET, Guna |\n| Unit | Learning Resource Center (LRC) / Library |\n| Topics | Book lending; reference services; inter-library loan; DELNET; SDI; photocopy; current awareness; user awareness; IEEE digital library resources; LRC committee |\n| Source basis | User-provided LRC services text and two user-provided text extracts |\n| Unspecified details | Opening hours, library location/contact, photocopy rates, account/login instructions, and exact subscription access were not supplied |",
+                    "metadata": {
+                        "content_type": "doc_guidance",
+                        "index": false,
+                        "chunk_id": "badf09d9d29b",
+                        "doc_type": "library",
+                        "audience": "students",
+                        "doc": "JUET_LRC_Library_Services_RAG_Ready.pdf",
+                        "page_end": 9,
+                        "page_start": 9,
+                        "table_id": "JUET_LRC_Library_Services_RAG_Ready_t218",
+                        "section": "11. RAG Retrieval Guidance and Metadata"
+                    },
+                    "distance": 0.47482746839523315,
+                    "relevant": false
+                },
+                {
+                    "rank": 4,
+                    "text": "[JUET LRC Library Services RAG Ready > 11. RAG Retrieval Guidance and Metadata]\nMetadata Field: Unspecified details; Value: Opening hours, library location/contact, photocopy rates, account/login instructions, and exact subscription access were not supplied.",
+                    "metadata": {
+                        "page_start": 9,
+                        "page_end": 9,
+                        "section": "11. RAG Retrieval Guidance and Metadata",
+                        "table_id": "JUET_LRC_Library_Services_RAG_Ready_t218",
+                        "doc": "JUET_LRC_Library_Services_RAG_Ready.pdf",
+                        "chunk_id": "04b6d05accf6",
+                        "index": false,
+                        "doc_type": "library",
+                        "content_type": "doc_guidance",
+                        "audience": "students"
+                    },
+                    "distance": 0.4800764322280884,
+                    "relevant": false
+                },
+                {
+                    "rank": 5,
+                    "text": "[JUET Academic System Standing Orders RAG Ready > 17. FACILITIES FOR STUDENTS]\n17.1 Air Conditioned / Air Cooled Auditorium, Lecture theatres, Classrooms and Laboratories.\n17.2 Air Cooled and very well stocked Learning Resource Centre open upto 11.00 PM.\n17.3 Air Cooled hostels with 2 &3 bed configuration provided with all facilities and amenities like:-\n(a) Clean toilets with geysers.\n(b) Water Cooler fitted with purifiers\n(c) Gymnasium in cluster of 3-4 hostels\n(d) TV & TT halls in cluster of 3-4 hostels.\n17.4 24 x 7 internet connectivity in hostel.\n17.5 24 x 7 water and electrical supply with Independent Feeder and DG back up.\n17.6 Automated air cooled Student’s messes separately for boys and girls.\n17.7 Hospital with one medical officer and adequate number of paramedical staff, open 24 x 7 with ambulance facility.\n17.8 Automated laundry facility with drying arrangements.\n17.9 Sports facilities as follows:\n(a) A large multipurpose play field for football & cricket.\n(b) Two flood lit basket ball, volleyball and handball court for night use.\n(c) Four badminton courts.\n(d) Cricket nets with two cemented pitches.\n(e) Tennis court.\n(f) Swimming pool for girls.\n(g) Indoor & air cooled sports hall for basket ball, badminton and table tennis.\n17.10Shopping centres with facilities such as tuck-shop, grocery shop, multipurpose shop, bakery and barber shop.\n17.11Pantry at academic blocks & nominated hostels only.\n17.12Cafeteria and pantries which remain open by turn upto 18 hrs a day.",
+                    "metadata": {
+                        "page_start": 66,
+                        "page_end": 66,
+                        "source_page": 32,
+                        "audience": "students",
+                        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+                        "content_type": "prose",
+                        "index": true,
+                        "doc_type": "rules_regulations",
+                        "academic_year": "2023-24",
+                        "section": "17. FACILITIES FOR STUDENTS",
+                        "version_note": "Important version note: The source cover identifies A.Y. 2023-24. The source itself states that updates and instructions issued from time to time supersede these orders. Do not assume these rules are the latest/current policy without checking official notices. Parsing note: The following text is organized by original source page to preserve traceability. Tables and equations can be imperfectly ordered by PDF text extraction; the original source pages are appended after this searchable text section for visual verification. For RAG chunking, retain the source-page metadata and use table-aware parsing on the original pages where tabular structure matters.",
+                        "chunk_id": "0088d57a70ab"
+                    },
+                    "distance": 0.49150973558425903,
+                    "relevant": false
+                }
+            ]
+        }
+    ]
+}

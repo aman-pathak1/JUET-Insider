@@ -1,0 +1,351 @@
+﻿query_type,query,rank,chunk_id,distance,document,semester,text
+simple,When does the even semester start?,1,calendar_even_even_003,0.38157379627227783,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes
+Date or schedule: 5 January 2027
+Audience: Not specified"
+simple,When does the even semester start?,2,calendar_even_even_033,0.38888728618621826,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Faculty Vacations
+Date or schedule: 1 June–4 July 2027
+Audience: Faculty"
+simple,When does the even semester start?,3,calendar_even_even_002,0.396425724029541,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: New Ph.D. Registration (Even Semester)
+Date or schedule: 4–9 January 2027
+Audience: Ph.D."
+simple,When does the even semester start?,4,calendar_even_even_039,0.3975188136100769,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes for next semester
+Date or schedule: 20 July 2027
+Audience: Not specified"
+simple,When does the even semester start?,5,calendar_even_even_022,0.3995087146759033,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Student's Feedback & Elective Choice for next Semester
+Date or schedule: Before 15 May 2027
+Audience: Students"
+simple,When are the holidays?,1,calendar_odd_odd_h08,0.4340439438819885,holidays.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Holiday
+Holiday: Christmas Day
+Date or notes: 25 December 2026 (Friday)
+Audience: Students"
+simple,When are the holidays?,2,calendar_odd_odd_h16,0.4368788003921509,holidays.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Holiday
+Holiday: Christmas Day
+Date or notes: 25 December 2026 (Friday)
+Audience: Faculty and Staff"
+simple,When are the holidays?,3,calendar_odd_odd_h06,0.4454856514930725,holidays.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Holiday
+Holiday: Deepawali
+Date or notes: 8 November 2026 (Sunday)
+Audience: Students"
+simple,When are the holidays?,4,calendar_even_even_h03,0.447607159614563,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Students"
+simple,When are the holidays?,5,calendar_odd_odd_h14,0.45021265745162964,holidays.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Holiday
+Holiday: Deepawali
+Date or notes: 8 November 2026 (Sunday)
+Audience: Faculty and Staff"
+simple,When does T# start?,1,4f675473254b,0.554509699344635,JUET_Academic_System_Standing_Orders_RAG_Ready.pdf,,"[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]
+Syllabi Coverage:
+(i) T-1: Syllabi covered upto T-1.
+(ii) T-2: Syllabi covered upto T-2.
+(iii) T-3: Complete Syllabi
+Mandatory: -It is mandatory for every student to appear in T-3 examinations to be declared passed in that course."
+simple,When does T# start?,2,c6e6e9a335bd,0.5598828792572021,JUET_Academic_System_Standing_Orders_RAG_Ready.pdf,,"[JUET Academic System Standing Orders RAG Ready > 4. REGISTRATION FOR COURSE CREDITS > 4.3 Addition, Deletion and Withdrawal from Courses > Duration (Hrs):]
+| col1 | T-1 | T-2 | T-3 |
+|---|---|---|---|
+| Duration in Hours | 1 | 1 1⁄2 | 2 |"
+simple,When does T# start?,3,calendar_even_even_008,0.5758355855941772,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Test 1 (T-1)
+Date or schedule: 8–13 February 2027
+Audience: Not specified"
+simple,When does T# start?,4,calendar_even_even_026,0.5773874521255493,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: End Semester Examination Test 3 (T-3)
+Date or schedule: 17–22 May 2027
+Audience: Not specified"
+simple,When does T# start?,5,calendar_odd_odd_009,0.579128623008728,academic_schedule.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Academic schedule
+Event: Test 1 (T-1)
+Date or schedule: 24–29 August 2026
+Audience: Not specified"
+simple,When do even semester classes begin?,1,calendar_even_even_003,0.37603068351745605,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes
+Date or schedule: 5 January 2027
+Audience: Not specified"
+simple,When do even semester classes begin?,2,calendar_odd_odd_004,0.38047975301742554,academic_schedule.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Academic schedule
+Event: Commencement of classes for all courses (UG & PG), except first year
+Date or schedule: 21 July 2026
+Audience: UG & PG except first year"
+simple,When do even semester classes begin?,3,calendar_even_even_032,0.38754522800445557,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Summer Training for I, II, III year students
+Date or schedule: During 24 May–17 July 2027
+Audience: I, II, III year students"
+simple,When do even semester classes begin?,4,calendar_even_even_039,0.3882874846458435,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes for next semester
+Date or schedule: 20 July 2027
+Audience: Not specified"
+simple,When do even semester classes begin?,5,calendar_even_even_033,0.3916587829589844,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Faculty Vacations
+Date or schedule: 1 June–4 July 2027
+Audience: Faculty"
+mixed,"When does T# start, and when are the even semester holidays?",1,calendar_even_even_h03,0.39877867698669434,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Students"
+mixed,"When does T# start, and when are the even semester holidays?",2,calendar_even_even_h08,0.40016961097717285,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Faculty and Staff"
+mixed,"When does T# start, and when are the even semester holidays?",3,calendar_even_even_h01,0.41481202840805054,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Students"
+mixed,"When does T# start, and when are the even semester holidays?",4,calendar_even_even_h06,0.41759777069091797,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Faculty and Staff"
+mixed,"When does T# start, and when are the even semester holidays?",5,calendar_even_even_v01,0.42219340801239014,vacations.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Vacation
+Vacation: Mid Semester Break (Holi)
+From: 20 March 2027
+To: 26 March 2027
+Audience: Students"
+mixed,"When does the even semester start, and when does it end?",1,calendar_even_even_033,0.3953041434288025,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Faculty Vacations
+Date or schedule: 1 June–4 July 2027
+Audience: Faculty"
+mixed,"When does the even semester start, and when does it end?",2,calendar_even_even_003,0.39709222316741943,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes
+Date or schedule: 5 January 2027
+Audience: Not specified"
+mixed,"When does the even semester start, and when does it end?",3,calendar_even_even_026,0.40305542945861816,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: End Semester Examination Test 3 (T-3)
+Date or schedule: 17–22 May 2027
+Audience: Not specified"
+mixed,"When does the even semester start, and when does it end?",4,calendar_even_even_002,0.40566641092300415,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: New Ph.D. Registration (Even Semester)
+Date or schedule: 4–9 January 2027
+Audience: Ph.D."
+mixed,"When does the even semester start, and when does it end?",5,calendar_even_even_h08,0.4059205651283264,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Faculty and Staff"
+mixed,"When do even semester classes begin, and when do holidays start?",1,calendar_even_even_h03,0.37094128131866455,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Students"
+mixed,"When do even semester classes begin, and when do holidays start?",2,calendar_even_even_h08,0.3718632459640503,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Faculty and Staff"
+mixed,"When do even semester classes begin, and when do holidays start?",3,calendar_even_even_v01,0.3797687292098999,vacations.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Vacation
+Vacation: Mid Semester Break (Holi)
+From: 20 March 2027
+To: 26 March 2027
+Audience: Students"
+mixed,"When do even semester classes begin, and when do holidays start?",4,calendar_even_even_h01,0.3819429278373718,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Students"
+mixed,"When do even semester classes begin, and when do holidays start?",5,calendar_even_even_v03,0.3819478154182434,vacations.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Vacation
+Vacation: Mid Semester Vacation (Holi)
+From: 20 March 2027
+To: 26 March 2027
+Audience: Faculty"
+mixed,What is the examination schedule and holiday schedule for the even semester?,1,calendar_even_even_h08,0.3334168791770935,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Faculty and Staff"
+mixed,What is the examination schedule and holiday schedule for the even semester?,2,calendar_even_even_h03,0.3348771333694458,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Students"
+mixed,What is the examination schedule and holiday schedule for the even semester?,3,calendar_even_even_h06,0.34197455644607544,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Faculty and Staff"
+mixed,What is the examination schedule and holiday schedule for the even semester?,4,calendar_even_even_h10,0.34335267543792725,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Ramnavmi
+Date or notes: 15 April 2027 (Thursday)
+Audience: Faculty and Staff"
+mixed,What is the examination schedule and holiday schedule for the even semester?,5,calendar_even_even_h01,0.3434283137321472,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Students"
+contextual,"Compared with the odd semester, when does the even semester begin?",1,calendar_odd_odd_004,0.3820750117301941,academic_schedule.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Academic schedule
+Event: Commencement of classes for all courses (UG & PG), except first year
+Date or schedule: 21 July 2026
+Audience: UG & PG except first year"
+contextual,"Compared with the odd semester, when does the even semester begin?",2,calendar_odd_odd_038,0.4050273299217224,academic_schedule.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Academic schedule
+Event: Commencement of Classes for Next Semester
+Date or schedule: 5 January 2027
+Audience: Not specified"
+contextual,"Compared with the odd semester, when does the even semester begin?",3,calendar_even_even_003,0.4065738916397095,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Commencement of classes
+Date or schedule: 5 January 2027
+Audience: Not specified"
+contextual,"Compared with the odd semester, when does the even semester begin?",4,calendar_even_even_033,0.40703147649765015,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Faculty Vacations
+Date or schedule: 1 June–4 July 2027
+Audience: Faculty"
+contextual,"Compared with the odd semester, when does the even semester begin?",5,calendar_odd_odd_v01,0.40912044048309326,vacations.json,odd,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: odd
+Record type: Vacation
+Vacation: Mid Semester Break (Deepawali)
+From: 6 November 2026
+To: 14 November 2026
+Audience: Students"
+contextual,What are the important academic dates for the even semester?,1,calendar_even_even_033,0.37080347537994385,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Faculty Vacations
+Date or schedule: 1 June–4 July 2027
+Audience: Faculty"
+contextual,What are the important academic dates for the even semester?,2,calendar_even_even_h01,0.3719829320907593,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Students"
+contextual,What are the important academic dates for the even semester?,3,calendar_even_even_h06,0.37302494049072266,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Republic Day
+Date or notes: 26 January 2027 (Tuesday)
+Audience: Faculty and Staff"
+contextual,What are the important academic dates for the even semester?,4,calendar_even_even_h08,0.3762023448944092,holidays.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Holiday
+Holiday: Holi
+Date or notes: 22–23 March 2027 (Monday–Tuesday)
+Audience: Faculty and Staff"
+contextual,What are the important academic dates for the even semester?,5,calendar_even_even_034,0.37651073932647705,academic_schedule.json,even,"JUET Academic Calendar
+Academic year: 2026-2027
+Semester: even
+Record type: Academic schedule
+Event: Supplementary Examination (Even Semester) Registration
+Date or schedule: 12 July 2027
+Audience: Not specified"

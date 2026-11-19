@@ -1,0 +1,86 @@
+
+# ============================================================
+# JUET College Chatbot - Docker Ignore
+# Backend: Python + FastAPI
+# Frontend: React + Vite
+# ============================================================
+
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+
+
+# Secrets - NEVER include in Docker image
+.env
+.env.*
+!.env.example
+
+key
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+
+# Local databases / private data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+data/chat_history.db*
+data/unanswered_queries.json
+
+
+# Testing / evaluation
+.pytest_cache/
+tests/
+evaluation/
+data/processed/table_benchmark/
+
+
+# Logs
+logs/
+*.log
+
+
+# Git
+.git/
+.gitignore
+
+
+# Dev tools / documentation
+*.md
+.gemini/
+.vscode/
+
+
+# Frontend dependencies
+**/node_modules/
+
+
+# Frontend build artifacts
+frontend-react/dist/
+frontend-react/.vite/
+
+
+# Old Chroma backup
+juet_chroma_db_old/
+
+
+# BM25 reads only all_chunks.jsonl from extraction folders
+data/processed/juet_extraction_*/**
+!data/processed/juet_extraction_*/all_chunks.jsonl
+
+
+# Windows artifacts
+Thumbs.db
+desktop.ini

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "RAG001",
+    "question": "What is the minimum attendance required at JUET?",
+    "expected_answer": "A minimum of 80% attendance is required.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [46, 50],
+        "relevant_terms": ["attendance", "80"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG002",
+    "question": "What happens if a student's attendance is below 80%?",
+    "expected_answer": "The student may be detained from appearing in the theory examination.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [46, 50, 58],
+        "relevant_terms": ["attendance", "80", ["detained", "debarred", "detention"]]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG003",
+    "question": "How much weightage is given to T1?",
+    "expected_answer": "T1 carries 15% weightage.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [40],
+        "relevant_terms": ["t1", "15", "weightage"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG004",
+    "question": "What is the duration of T2?",
+    "expected_answer": "T2 has a duration of 1.5 hours.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [40, 41],
+        "relevant_terms": ["t2", ["1.5", "1 1/2", "one and half"], ["duration", "hrs", "hours"]]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG005",
+    "question": "Is appearing in T3 mandatory?",
+    "expected_answer": "Yes, appearing in T3 is mandatory.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [41],
+        "relevant_terms": ["t3", "mandatory"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG006",
+    "question": "How is CGPA converted into percentage?",
+    "expected_answer": "Percentage is calculated by multiplying CGPA by 10.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [46],
+        "relevant_terms": ["cgpa", ["10", "x 10", "times 10"], ["percentage", "conversion"]]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG007",
+    "question": "How many weeks are there in a typical semester?",
+    "expected_answer": "A typical semester has 16 weeks, including 15 teaching weeks.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [50],
+        "relevant_terms": ["16", "weeks", "15"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG008",
+    "question": "How many additional courses can a student register for?",
+    "expected_answer": "A student can register for up to two additional courses.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [39, 40],
+        "relevant_terms": ["additional", ["two", "2"], "courses"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG009",
+    "question": "What are the hostel curfew timings for boys and girls?",
+    "expected_answer": "The boys hostel curfew is 11 PM and the girls hostel curfew is 9:30 PM.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Academic_System_Standing_Orders_RAG_Ready.pdf",
+        "pages": [62, 63, 64],
+        "relevant_terms": ["hostel", ["curfew", "timing"], ["boys", "girls", "11", "9 30"]]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG010",
+    "question": "What is the caution money for B.Tech students?",
+    "expected_answer": "The caution money is Rs. 20,000 and is refundable.",
+    "expected_sources": [
+      {
+        "doc": "JUET_Fee_Structure_2026_27.pdf",
+        "pages": [2],
+        "relevant_terms": ["caution", ["20000", "20 000"], "refundable"]
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "RAG011",
+    "question": "What is the exact admission application deadline for 2027?",
+    "expected_answer": "The provided documents do not specify the exact admission deadline for 2027.",
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "id": "RAG012",
+    "question": "What are the exact current library opening and closing times?",
+    "expected_answer": "The provided documents do not specify the exact current library timings.",
+    "expected_sources": [],
+    "answerable": false
+  }
+]
